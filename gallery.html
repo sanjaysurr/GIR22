@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIR - Your Adventure Destination</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>GIR</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html#about" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="gallery.html#gallery" class="nav-link">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#accommodation" class="nav-link">Accommodation</a>
+                </li>
+                <li class="nav-item">
+                    <a href="activity.html" class="nav-link">Activity</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#package" class="nav-link">Package</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to GIR</h1>
+            <p>Your Ultimate Adventure Destination</p>
+            <a href="#about" class="cta-button">Explore Now</a>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- GALLERY: GLASS MORPHISM -->
+<section id="gallery" class="section">
+    <div class="container">
+        <h2 class="section-title">Moments in Nature</h2>
+        <p class="section-subtitle" style="text-align:center;max-width:800px;margin:0 auto 3rem;color:#2c5530;font-weight:500;">
+            Hover to feel the depth of Hessarghata.
+        </p>
+
+        <div class="glass-gallery">
+            <div class="glass-card" style="--x:1; --y:1;">
+                <img src="img/IMG_7628.JPG" alt="Dawn at lake">
+                <div class="glass-overlay"><span>Golden Dawn</span></div>
+            </div>
+            <div class="glass-card" style="--x:1; --y:2;">
+                <img src="img/IMG_7643.JPG" alt="Mud house">
+                <div class="glass-overlay"><span>Mud House Serenity</span></div>
+            </div>
+            <div class="glass-card" style="--x:2; --y:1;">
+                <img src="img/IMG_7648.JPG" alt="Tents">
+                <div class="glass-overlay"><span>Stargazing Tents</span></div>
+            </div>
+            <div class="glass-card" style="--x:2; --y:2;">
+                <img src="img/IMG_7628.JPG" alt="Forest path">
+                <div class="glass-overlay"><span>Whispering Trails</span></div>
+            </div>
+            <div class="glass-card" style="--x:1; --y:3;">
+                <img src="img/IMG_7643.JPG" alt="Bonfire">
+                <div class="glass-overlay"><span>Bonfire Nights</span></div>
+            </div>
+            <div class="glass-card" style="--x:2; --y:3;">
+                <img src="img/IMG_7648.JPG" alt="Bird">
+                <div class="glass-overlay"><span>Wings of Freedom</span></div>
+            </div>
+        </div>
+    </div>
+ <!-- JavaScript for Mobile Menu -->
+    <script>
+        const hamburger = document.querySelector(".hamburger");
+        const navMenu = document.querySelector(".nav-menu");
+
+        hamburger.addEventListener("click", () => {
+            hamburger.classList.toggle("active");
+            navMenu.classList.toggle("active");
+        });
+
+        document.querySelectorAll(".nav-link").forEach(n => n.addEventListener("click", () => {
+            hamburger.classList.remove("active");
+            navMenu.classList.remove("active");
+        }));
+    </script> 
+    
+</section>
