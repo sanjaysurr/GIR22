@@ -28,6 +28,7 @@ body {
     z-index: 1000;
     transition: all 0.3s ease;
     box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+    padding-top: 13px;
 }
 
 .nav-container {
@@ -46,6 +47,16 @@ body {
     font-weight: bold;
 }
 
+.logo img {
+    height: 70px;
+    width: 100px;
+}
+.brand-name {
+    font-size: 1.4rem;
+    color:#4CAF50;
+    font-weight: 800;
+    font-family: 'Segoe UI', sans-serif;
+}
 .nav-menu {
     display: flex;
     list-style: none;
@@ -182,27 +193,78 @@ body {
     max-width: 1200px;
     padding: 0 20px;
     animation: fadeInUp 1s ease-out;
+        margin-top: 654px;
 }
 
-.hero h1 {
-    font-size: 4rem;
+.hero-content h1 {
+    font-size: clamp(1.8rem, 3vw + 1rem, 3.5rem);
     margin-bottom: 1.5rem;
-    font-weight: 800;
+    font-weight: 700;
     text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
     line-height: 1.2;
     text-transform: uppercase;
     letter-spacing: 2px;
+    color: #ffffff;
+    transition: all 0.3s ease;
+    cursor: pointer;
 }
 
-.hero p {
-    font-size: 1.8rem;
+.hero-content h1:hover {
+    color: #f0f8f0;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+.hero-content p {
+    font-size: clamp(0.95rem, 1.2vw + 0.6rem, 1.4rem);
     margin-bottom: 2.5rem;
     opacity: 0.95;
     text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
-    font-weight: 300;
+    font-weight: 400;
     max-width: 800px;
     margin-left: auto;
     margin-right: auto;
+    color: #f5f5f5;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.hero-content p:hover {
+    color: #ffffff;
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.02);
+    }
+}
+
+.hero h1 {
+    font-size: clamp(1.8rem, 3vw + 1rem, 3.5rem);
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+    line-height: 1.2;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.hero p {
+    font-size: clamp(0.95rem, 1.2vw + 0.6rem, 1.4rem);
+    margin-bottom: 2.5rem;
+    opacity: 0.95;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+    font-weight: 400;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #f5f5f5;
+    transition: all 0.3s ease;
 }
 
 .cta-button {
@@ -241,66 +303,35 @@ body {
 
 /* Responsive adjustments */
 @media (max-width: 1200px) {
-    .hero h1 {
-        font-size: 3.5rem;
-    }
-    
-    .hero p {
-        font-size: 1.6rem;
-    }
+    .hero h1,
+    .hero-content h1 { font-size: 3rem; }
+    .hero p,
+    .hero-content p { font-size: 1.3rem; }
 }
 
 @media (max-width: 992px) {
-    .hero h1 {
-        font-size: 3rem;
-    }
-    
-    .hero p {
-        font-size: 1.4rem;
-    }
+    .hero h1,
+    .hero-content h1 { font-size: 2.5rem; }
+    .hero p,
+    .hero-content p { font-size: 1.15rem; }
 }
 
 @media (max-width: 768px) {
-    .hero {
-        height: 80vh;
-        min-height: 500px;
-    }
-    
-    .hero h1 {
-        font-size: 2.5rem;
-    }
-    
-    .hero p {
-        font-size: 1.2rem;
-        margin-bottom: 2rem;
-    }
-    
-    .cta-button {
-        padding: 12px 30px;
-        font-size: 1rem;
-    }
+    .hero { height: 80vh; min-height: 500px; }
+    .hero h1,
+    .hero-content h1 { font-size: 2rem; }
+    .hero p,
+    .hero-content p { font-size: 1rem; margin-bottom: 2rem; }
+    .cta-button { padding: 12px 30px; font-size: 0.95rem; }
 }
 
 @media (max-width: 576px) {
-    .hero {
-        height: 70vh;
-        min-height: 400px;
-    }
-    
-    .hero h1 {
-        font-size: 2rem;
-        margin-bottom: 1rem;
-    }
-    
-    .hero p {
-        font-size: 1rem;
-        margin-bottom: 1.5rem;
-    }
-    
-    .cta-button {
-        padding: 10px 25px;
-        font-size: 0.9rem;
-    }
+    .hero { height: 70vh; min-height: 400px; }
+    .hero h1,
+    .hero-content h1 { font-size: 1.75rem; margin-bottom: 1rem; }
+    .hero p,
+    .hero-content p { font-size: 0.9rem; margin-bottom: 1.5rem; }
+    .cta-button { padding: 10px 25px; font-size: 0.9rem; }
 }
 
 /* Ensure video covers the full hero section on all devices */
@@ -354,7 +385,205 @@ body {
         font-size: 1rem;
     }
 }
+/* -------------------------------------------------
+   Hero inner flex container (text + form)
+   ------------------------------------------------- */
+.hero-inner {
+    position: relative;
+    z-index: 3;
+    width: 80%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4rem;
+    flex-wrap: wrap;        
+}
 
+/* Text side */
+.hero-content {
+    flex: 1 1 45%;                 /* ~45% on large screens */
+    min-width: 300px;
+    animation: fadeInUp 1s ease-out;
+}
+
+/* Form side */
+.hero-form-wrapper {
+    flex: 1 1 45%;
+    min-width: 300px;
+}
+
+/* -------------------------------------------------
+   Form styling
+   ------------------------------------------------- */
+.hero-form {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(8px);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0,0,0,.3);
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.hero-form input,
+.hero-form textarea {
+    width: 100%;
+    padding: 0.9rem 1.2rem;
+    border: none;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    font-size: 1rem;
+    transition: background .3s;
+}
+
+.hero-form input::placeholder,
+.hero-form textarea::placeholder {
+    color: rgba(255,255,255,.7);
+}
+
+.hero-form input:focus,
+.hero-form textarea:focus {
+    outline: none;
+    background: rgba(255,255,255,.3);
+}
+
+/* Submit button – reuse .cta-button style */
+.hero-form .form-submit {
+    width: 100%;
+    margin-top: .5rem;
+}
+
+/* -------------------------------------------------
+   Responsive tweaks
+   ------------------------------------------------- */
+@media (max-width: 992px) {
+    .hero-inner {
+        flex-direction: column;
+        text-align: center;
+        width: 100%;
+        padding: 0 15px;
+        gap: 2rem;
+    }
+    .hero-content,
+    .hero-form-wrapper {
+        flex: 1 1 100%;
+        width: 100%;
+        min-width: 0;
+    }
+    .hero-form {
+        max-width: 100%;
+        width: 100%;
+        margin: 0 auto;
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        height: auto;
+        min-height: 100vh;
+        padding: 80px 15px 40px;
+    }
+    
+    .hero-inner {
+        width: 100%;
+        padding: 0 10px;
+        gap: 2rem;
+    }
+    
+    .hero-content {
+        padding: 0;
+    }
+    
+    .hero-content h1 {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+        line-height: 1.3;
+    }
+    
+    .hero-content p {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .hero-form-wrapper {
+        width: 100%;
+    }
+    
+    .hero-form {
+        padding: 1.5rem 1rem;
+        width: 100%;
+        max-width: 100%;
+    }
+    
+    .hero-form input,
+    .hero-form textarea,
+    .hero-form select {
+        padding: 0.8rem 1rem;
+        font-size: 1rem;
+        width: 100%;
+    }
+    
+    .hero-form textarea {
+        min-height: 80px;
+        resize: vertical;
+    }
+    
+    .submit-btn {
+        padding: 12px 24px;
+        font-size: 1rem;
+        width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero {
+        padding: 70px 10px 30px;
+        min-height: auto;
+        height: auto;
+    }
+    
+    .hero-inner {
+        padding: 0 5px;
+        gap: 1.5rem;
+    }
+    
+    .hero-form {
+        padding: 1.2rem 0.8rem;
+    }
+    
+    .hero-content h1 {
+        font-size: 1.75rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    .hero-content p {
+        font-size: 0.9rem;
+        margin-bottom: 1.2rem;
+    }
+    
+    .hero-form {
+        padding: 1.2rem 0.8rem;
+    }
+    
+    .hero-form input,
+    .hero-form textarea,
+    .hero-form select {
+        padding: 0.7rem 0.9rem;
+        font-size: 0.95rem;
+    }
+    
+    .cta-button {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+}
 .cta-button {
     display: inline-block;
     padding: 15px 40px;
@@ -376,44 +605,58 @@ body {
 }
 
 /* Responsive adjustments */
-@media (max-width: 992px) {
-    .hero-content h1 {
-        font-size: 3.5rem;
-    }
-    
-    .hero-content p {
-        font-size: 1.3rem;
-    }
+/* Duplicate styles removed - using main responsive styles above */
+/* ===========================================
+   FIX: Make SELECT fully transparent (like inputs)
+   =========================================== */
+.hero-form select {
+    background: rgba(255, 255, 255, 0.2) !important;
+    color: #fff !important;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 5'%3E%3Cpath fill='%23ffffff' d='M2 0L0 2h4zm0 5L0 3h4z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 0.65rem;
+    padding-right: 2.8rem !important;
+    cursor: pointer;
+}
+
+/* Fix for SELECT options list (dropdown menu) */
+.hero-form select option {
+    background: rgba(0, 0, 0, 0.9) !important;
+    color: #fff !important;
+}
+
+/* Hover effect on options */
+.hero-form select option:hover {
+    background: rgba(44, 85, 48, 0.9) !important; /* Your green color */
+}
+
+/* Ensure select dropdown works on mobile */
+.hero-form select,
+.contact-form select {
+    width: 100%;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    cursor: pointer;
 }
 
 @media (max-width: 768px) {
-    .hero-content h1 {
-        font-size: 2.8rem;
-    }
-    
-    .hero-content p {
-        font-size: 1.2rem;
-    }
-    
-    .cta-button {
-        padding: 12px 30px;
-        font-size: 0.9rem;
+    .hero-form select,
+    .contact-form select {
+        font-size: 1rem;
+        padding: 0.8rem 3rem 0.8rem 1rem;
     }
 }
 
 @media (max-width: 480px) {
-    .hero-content h1 {
-        font-size: 2.2rem;
-    }
-    
-    .hero-content p {
-        font-size: 1rem;
-        margin-bottom: 1.5rem;
-    }
-    
-    .cta-button {
-        padding: 10px 25px;
-        font-size: 0.8rem;
+    .hero-form select,
+    .contact-form select {
+        font-size: 0.95rem;
+        padding: 0.7rem 2.5rem 0.7rem 0.9rem;
     }
 }
 
@@ -691,7 +934,7 @@ body {
 /* Why Choose Us Section */
 .why-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 2rem;
     margin-top: 3rem;
 }
@@ -747,6 +990,94 @@ body {
     color: #666;
     line-height: 1.7;
     font-size: 1rem;
+}
+
+/* Mobile Responsive Styles for Why Section */
+@media (max-width: 992px) {
+    .why-grid {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .why-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .why-card.featured {
+        transform: scale(1);
+    }
+}
+
+@media (max-width: 768px) {
+    .why-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin-top: 2rem;
+    }
+    
+    .why-card {
+        padding: 1.8rem 1.5rem;
+    }
+    
+    .why-card.featured {
+        transform: none;
+        border-width: 2px;
+    }
+    
+    .why-icon {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+    }
+    
+    .why-card h3 {
+        font-size: 1.3rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    .why-card p {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+    
+    .why-badge {
+        top: 10px;
+        right: -30px;
+        padding: 3px 32px;
+        font-size: 0.7rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .why-grid {
+        gap: 1.2rem;
+        margin-top: 1.5rem;
+    }
+    
+    .why-card {
+        padding: 1.5rem 1.2rem;
+    }
+    
+    .why-icon {
+        font-size: 2.2rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    .why-card h3 {
+        font-size: 1.2rem;
+        margin-bottom: 0.7rem;
+    }
+    
+    .why-card p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+    
+    .why-badge {
+        top: 8px;
+        right: -28px;
+        padding: 3px 28px;
+        font-size: 0.65rem;
+    }
 }   
 
 /* Contact Section */
@@ -846,6 +1177,32 @@ body {
 .submit-btn:hover {
     background: #1e3a21;
     transform: translateY(-2px);
+}
+
+/* Status message styling */
+.status {
+    margin-top: 1rem;
+    padding: 0.75rem;
+    text-align: center;
+    font-size: 0.9rem;
+    border-radius: 8px;
+    min-height: 20px;
+}
+
+@media (max-width: 768px) {
+    .status {
+        font-size: 0.85rem;
+        padding: 0.6rem;
+        margin-top: 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .status {
+        font-size: 0.8rem;
+        padding: 0.5rem;
+        margin-top: 0.6rem;
+    }
 }
 
 /* Blog Section */
@@ -1062,27 +1419,34 @@ body {
     }
 
     .hero-content h1 {
-        font-size: 2.5rem;
+        font-size: 3.5rem;
     }
 
     .hero-content p {
-        font-size: 1.1rem;
+        font-size: 1.3rem;
     }
     
     .hero {
         height: auto;
-        min-height: 100vh;
+        min-height: auto;
         padding: 100px 20px 60px;
+    }
+    
+    .hero-inner {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
     }
 }
 
 @media (max-width: 768px) {
     .hero-content h1 {
-        font-size: 2.2rem;
+        font-size: 2.5rem;
     }
     
     .hero-content p {
-        font-size: 1rem;
+        font-size: 1.2rem;
     }
     
     .hero-image {
@@ -1098,6 +1462,43 @@ body {
         grid-template-columns: 1fr;
         gap: 2rem;
     }
+    
+    .contact-form {
+        padding: 1.5rem;
+        width: 100%;
+    }
+    
+    .contact-info {
+        width: 100%;
+        padding: 0;
+    }
+    
+    .contact-info h3 {
+        font-size: 1.5rem;
+        margin-bottom: 0.8rem;
+    }
+    
+    .contact-info p {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .contact-item {
+        margin-bottom: 1rem;
+    }
+    
+    .contact-item i {
+        font-size: 1.2rem;
+    }
+    
+    .contact-item h4 {
+        font-size: 1rem;
+    }
+    
+    .contact-item p {
+        font-size: 0.9rem;
+        margin: 0;
+    }
 
     .section-title {
         font-size: 2rem;
@@ -1105,6 +1506,22 @@ body {
 
     .package-card.featured {
         transform: none;
+    }
+    
+    .form-group {
+        margin-bottom: 1rem;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 10px 12px;
+        font-size: 0.95rem;
+    }
+    
+    .submit-btn {
+        padding: 12px 24px;
+        font-size: 0.95rem;
     }
 }
 
@@ -1125,6 +1542,51 @@ body {
     .activity-grid,
     .package-grid {
         grid-template-columns: 1fr;
+    }
+    
+    .contact-content {
+        gap: 1.5rem;
+    }
+    
+    .contact-form {
+        padding: 1.2rem 1rem;
+    }
+    
+    .contact-info h3 {
+        font-size: 1.3rem;
+    }
+    
+    .contact-info p {
+        font-size: 0.95rem;
+    }
+    
+    .contact-details {
+        gap: 1rem;
+    }
+    
+    .form-group {
+        margin-bottom: 1rem;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+    
+    .form-group textarea {
+        min-height: 100px;
+    }
+    
+    .submit-btn {
+        padding: 12px 20px;
+        font-size: 0.9rem;
+    }
+    
+    .section-title {
+        font-size: 1.75rem;
+        margin-bottom: 2rem;
     }
 }
 
@@ -1176,6 +1638,37 @@ html {
     color: #333;
     font-weight: 500;
     margin-bottom: 1.3rem;
+    
+}
+
+/* -------------------------------------------------
+   NATURE DIVIDER – super attractive version
+   ------------------------------------------------- */
+
+
+/* Animations */
+@keyframes leafFloat {
+    0%,100% { transform: translateY(-50%) translateX(0); }
+    50%     { transform: translateY(-50%) translateX(-8px); }
+}
+@keyframes pulse {
+    0%,100% { transform: scale(1); }
+    50%     { transform: scale(1.05); }
+}
+@keyframes dash {
+    to { stroke-dashoffset: -40; }
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    .nature-divider { height: 110px; margin: 3rem 0; }
+    .leaf { width: 36px; height: 36px; }
+    .divider-title { font-size: 1.25rem; }
+    .icon-zip { width: 28px; height: 28px; }
+}
+@media (max-width: 480px) {
+    .ornament { flex-direction: column; gap: 0.5rem; }
+    .divider-title { font-size: 1.1rem; }
 }
 
 .story-text p,
@@ -1317,7 +1810,7 @@ html {
 }
 
 .offer-card.featured {
-    border: 2px solid #2c5530;
+    border: 2px solid #763a16;
     background: #f8fbf8;
 }
 
@@ -1325,7 +1818,7 @@ html {
     position: absolute;
     top: 12px;
     right: -32px;
-    background: #2c5530;
+    background: #763a16;
     color: white;
     padding: 4px 36px;
     font-size: 0.75rem;
@@ -1662,7 +2155,7 @@ body {
 
 .activity-card img {
     width: 100%;
-    height: 160px;
+    height: 360px;
     object-fit: cover;
     border-radius: 8px;
     margin-bottom: 12px;
@@ -1696,7 +2189,8 @@ body {
 }
 
 .activity-card.small img {
-    height: 80px;
+    height: 380px;
+    width: 300px;
     border-radius: 8px;
 }
 
@@ -1771,4 +2265,170 @@ body {
         height: 100%;
         object-fit: cover;
     }
+}
+
+/* Floating Action Buttons */
+.floating-buttons {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 1000;
+}
+
+.fab-btn {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: white;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    transform: translateY(0);
+}
+
+.fab-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+}
+
+/* Call Button - Green */
+.call-btn {
+    background:rgb(22, 119, 216);
+}
+
+.call-btn:hover {
+    background: rgb(22, 119, 216);
+}
+
+/* WhatsApp Button - Official Green */
+.whatsapp-btn {
+    background: #25D366;
+}
+
+.whatsapp-btn:hover {
+    background: #1ebe57;
+}
+
+/* Responsive: Stack nicely on small screens */
+@media (max-width: 480px) {
+    .floating-buttons {
+        bottom: 15px;
+        right: 15px;
+    }
+    .fab-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 22px;
+    }
+}
+
+.contact-info {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.contact-info li {
+    margin-bottom: 8px;
+}
+.contact-info a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+.contact-info a:hover {
+    text-decoration: underline;
+}
+.contact-info i {
+    margin-right: 8px;
+    width: 16px;
+}
+/* -------------------------------------------------
+   STARTING PRICE SECTION – ONLY PRICES + LABEL
+   ------------------------------------------------- */
+   .starting-price-section {
+    padding: 90px 0 70px;
+    background: linear-gradient(135deg, #f5f9ff 0%, #e8f4ff 100%);
+    text-align: center;
+}
+.sp-title {
+    font-size: 2.3rem;
+    margin-bottom: .4rem;
+    color: #1a5d1a;
+}
+.sp-subtitle {
+    font-size: 1.05rem;
+    color: #555;
+    max-width: 720px;
+    margin: 0 auto 2.5rem;
+}
+.sp-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.sp-card {
+    background: #fff;
+    padding: 2rem 1.2rem;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+.sp-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 18px 40px rgba(0,0,0,.13);
+}
+.sp-icon {
+    font-size: 2.6rem;
+    margin-bottom: .8rem;
+    color: #1a5d1a;
+}
+.sp-name {
+    font-size: 1.35rem;
+    font-weight: 600;
+    margin-bottom: .7rem;
+    color: #2c3e50;
+}
+.sp-price {
+    line-height: 1.3;
+}
+.sp-label {
+    display: block;
+    font-size: .85rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: .8px;
+    color: #7f8c8d;
+    margin-bottom: .25rem;
+}
+.sp-amount {
+    font-size: 2.3rem;
+    font-weight: 800;
+    color: #763a16;
+}
+.sp-per {
+    display: block;
+    font-size: .9rem;
+    font-weight: 500;
+    color: #777;
+    margin-top: .2rem;
+}
+.sp-note {
+    margin-top: 2rem;
+    color: #666;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .sp-grid { gap: 1.5rem; }
+    .sp-card { padding: 1.5rem 1rem; }
+    .sp-title { font-size: 2rem; }
 }

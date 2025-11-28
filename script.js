@@ -1,3 +1,116 @@
+// THEME TOGGLE WITH PERSISTENCE
+(function () {
+  const root = document.documentElement;
+  const toggleBtn = document.querySelector('.theme-toggle');
+  const saved = localStorage.getItem('gir_theme');
+
+  if (saved === 'dark') {
+    root.classList.add('dark-theme');
+  }
+
+  if (toggleBtn) {
+    toggleBtn.addEventListener('click', () => {
+      root.classList.toggle('dark-theme');
+      const isDark = root.classList.contains('dark-theme');
+      localStorage.setItem('gir_theme', isDark ? 'dark' : 'light');
+      toggleBtn.innerHTML = isDark ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
+    });
+    // ensure icon reflects state on load
+    const isDark = root.classList.contains('dark-theme');
+    toggleBtn.innerHTML = isDark ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
+  }
+})();
+
+// NAVBAR SHRINK AND ACTIVE LINK HIGHLIGHT
+(function () {
+  const navbar = document.querySelector('.navbar');
+  const links = document.querySelectorAll('.nav-link[href^="#"], .nav-link[href*="index.html#"]');
+  const sections = Array.from(document.querySelectorAll('section[id]'));
+
+  const onScroll = () => {
+    // shrink effect
+    if (navbar) {
+      if (window.scrollY > 20) {
+        navbar.style.boxShadow = '0 6px 24px rgba(0,0,0,0.12)';
+      } else {
+        navbar.style.boxShadow = '';
+      }
+    }
+    // active link highlight
+    const scrollPos = window.scrollY + 120; // offset for fixed nav
+    let currentId = null;
+    for (const sec of sections) {
+      if (sec.offsetTop <= scrollPos && (sec.offsetTop + sec.offsetHeight) > scrollPos) {
+        currentId = sec.id;
+        break;
+      }
+    }
+    links.forEach(a => {
+      const href = a.getAttribute('href') || '';
+      const id = href.includes('#') ? href.split('#').pop() : '';
+      if (id && id === currentId) {
+        a.classList.add('active');
+      } else {
+        a.classList.remove('active');
+      }
+    });
+  };
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
+
+// REVEAL ON SCROLL
+(function () {
+  const revealEls = document.querySelectorAll('.section, .activity-card, .accommodation-card, .why-card, .offer-card, .blog-card');
+  revealEls.forEach(el => el.classList.add('reveal'));
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { rootMargin: '0px 0px -10% 0px', threshold: 0.1 });
+
+  revealEls.forEach(el => io.observe(el));
+})();
+
+// BACK TO TOP BUTTON
+(function () {
+  const topBtn = document.querySelector('.top-btn');
+  if (!topBtn) return;
+
+  const onScroll = () => {
+    if (window.scrollY > 400) topBtn.classList.add('visible');
+    else topBtn.classList.remove('visible');
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
+
+// MOBILE MENU SCROLL LOCK AND RESIZE CLOSE
+(function () {
+  const hamburger = document.querySelector('.hamburger');
+  const navMenu = document.querySelector('.nav-menu');
+  if (!hamburger || !navMenu) return;
+
+  const syncScrollLock = () => {
+    const active = navMenu.classList.contains('active');
+    document.body.classList.toggle('no-scroll', active);
+  };
+
+  hamburger.addEventListener('click', syncScrollLock);
+  document.querySelectorAll('.nav-link').forEach(link => link.addEventListener('click', syncScrollLock));
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 992 && navMenu.classList.contains('active')) {
+      navMenu.classList.remove('active');
+      hamburger.classList.remove('active');
+      document.body.classList.remove('no-scroll');
+    }
+  });
+})();
 // Mobile Menu Toggle
 const hamburger = document.querySelector('.hamburger');
 const navMenu = document.querySelector('.nav-menu');
@@ -254,3 +367,6 @@ style.textContent = `
     }
 `;
 document.head.appendChild(style);
+
+
+

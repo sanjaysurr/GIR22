@@ -12,9 +12,11 @@
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
-            <div class="nav-logo">
-                <h2>GIR</h2>
-            </div>
+            <div class="logo">
+    <img src="img/logo.png" alt="GIR" />
+    
+    
+</div>
             <ul class="nav-menu">
                 <li class="nav-item"><a href="index.html#home" class="nav-link">Home</a></li>
                 <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
@@ -22,7 +24,10 @@
                 <li class="nav-item"><a href="acc.html" class="nav-link">Accommodation</a></li>
                 <li class="nav-item"><a href="activity.html" class="nav-link">Activity</a></li>
                 <li class="nav-item"><a href="package.html" class="nav-link">Package</a></li>
-                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="nav-item"><a href="index.html#contact" class="nav-link">Contact</a></li>
+                
+                
+                
             </ul>
             <div class="hamburger">
                 <span class="bar"></span>
@@ -57,8 +62,9 @@
                         <li>Delicious Buffet Lunch</li>
                         <li>High-Tea and Snacks</li>
                         <li>All Activities: Pool, Rain Dance, Zip Line, Rope, Indoor & Outdoor Games</li>
+                        
                     </ul>
-                    <a href="#contact" class="cta-btn" style="margin-top:1rem;">Book Your Day Outing</a>
+                    <a href="index.html#contact" class="cta-btn" style="margin-top:1rem;">Book Your Day Outing</a>
                 </div>
 
                 <!-- Overnight Stay Card -->
@@ -86,73 +92,88 @@
                         <li>Customizable Team-Building Plans</li>
                         <li>Dedicated Events Coordination</li>
                     </ul>
-                    <a href="#contact" class="cta-btn" style="margin-top:1rem;">Contact Our Events Team</a>
+                    <a href="index.html#contact" class="cta-btn" style="margin-top:1rem;">Contact Our Events Team</a>
                 </div>
+
+               
             </div>
 
             <div class="offer-invitation">
                 <p class="invitation-text">
                     Not sure which package suits you best? <strong>Tell us your group size and dates</strong>, and we’ll recommend the perfect plan.
                 </p>
-                <a href="#contact" class="cta-btn">Talk to Us</a>
+                <a href="index.html" class="cta-btn">Talk to Us</a>
             </div>
         </div>
     </section>
 
-    <!-- Contact CTA -->
-    <section id="contact" class="section contact-section">
-        <div class="container">
-            <h2 class="section-title">Contact Us</h2>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h3>Ready to Plan Your Package?</h3>
-                    <p>Share your preferred dates, group size, and package type. We’ll tailor the perfect experience for you.</p>
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <i class="fas fa-phone"></i>
-                            <div>
-                                <h4>Phone</h4>
-                                <p>+1 (555) 123-4567</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <h4>Email</h4>
-                                <p>info@girdestination.com</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="contact-form">
-                    <form>
-                        <div class="form-group">
-                            <input type="text" placeholder="Your Name" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" placeholder="Your Email" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="tel" placeholder="Your Phone">
-                        </div>
-                        <div class="form-group">
-                            <select required>
-                                <option value="">Select Package</option>
-                                <option value="day-out">Day Out Package</option>
-                                <option value="overnight">Overnight Stay</option>
-                                <option value="corporate">Corporate/Group</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <textarea placeholder="Your Message" rows="5"></textarea>
-                        </div>
-                        <button type="submit" class="submit-btn">Send Message</button>
-                    </form>
+    <!-- ============================================= -->
+<!--  NEW SECTION – STARTING PRICES ONLY           -->
+<!-- ============================================= -->
+<section class="starting-price-section">
+    <div class="container">
+        <h2 class="sp-title">Package Starting Prices</h2>
+        <p class="sp-subtitle">All rates are per person (taxes included). Prices may vary based on season & group size.</p>
+
+        <div class="sp-grid">
+
+            <!-- Dayout -->
+            <div class="sp-card">
+                <div class="sp-icon"><i class="fas fa-sun"></i></div>
+                <h3 class="sp-name">Dayout Package</h3>
+                <div class="sp-price">
+                    <span class="sp-label">Starting from</span>
+                    <span class="sp-amount">₹999</span>
+                    <span class="sp-per">Per person</span>
                 </div>
             </div>
-        </div>
-    </section>
 
+            <!-- Tent Stay -->
+            <div class="sp-card">
+                <div class="sp-icon"><i class="fas fa-campground"></i></div>
+                <h3 class="sp-name">Tent Stay</h3>
+                <div class="sp-price">
+                    <span class="sp-label">Starting from</span>
+                    <span class="sp-amount">₹1,800</span>
+                    <span class="sp-per">Per person</span>
+                </div>
+            </div>
+
+            <!-- Room Stay -->
+            <div class="sp-card">
+                <div class="sp-icon"><i class="fas fa-bed"></i></div>
+                <h3 class="sp-name">Room Stay</h3>
+                <div class="sp-price">
+                    <span class="sp-label">Starting from</span>
+                    <span class="sp-amount">₹2,750</span>
+                    <span class="sp-per">Per person</span>
+                </div>
+            </div>
+
+        </div>
+
+      
+    </div>
+</section>
+
+    <!-- Floating Action Buttons (Call & WhatsApp) -->
+<div class="floating-buttons">
+    <!-- Call Button -->
+    <a href="tel:+918123456789" class="fab-btn call-btn" aria-label="Call Us">
+        <i class="fas fa-phone"></i>
+    </a>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/918123456789?text=Hi!%20I'm%20interested%20in%20GIR%20packages." 
+       class="fab-btn whatsapp-btn" 
+       target="_blank" 
+       rel="noopener" 
+       aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</div>
+
+   
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
@@ -164,32 +185,49 @@
                 <div class="footer-section">
                     <h4>Quick Links</h4>
                     <ul>
-                        <li><a href="index.html#home">Home</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="gallery.html">Gallery</a></li>
-                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
                     <h4>Services</h4>
                     <ul>
-                        <li><a href="acc.html">Accommodation</a></li>
-                        <li><a href="activity.html">Activities</a></li>
-                        <li><a href="package.html">Packages</a></li>
+                        
+                        <li><a href="#accommodation">Accommodation</a></li>
+                        <li><a href="#activity">Activities</a></li>
+                        <li><a href="#package">Packages</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li>
+                            <a href="tel:+919876543210">
+                                <i class="fas fa-phone"></i> +91 98802 35556
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:greeninfinityresort@gmail.com" 
+                            style="color: inherit; text-decoration: none;">
+                            <i class="fas fa-envelope"></i> greeninfinityresort@gmail.com
+                         </a>
+                        </li>
                     </ul>
                 </div>
                 <div class="footer-section">
                     <h4>Follow Us</h4>
                     <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.facebook.com/people/Green-infinity-Resort/61573193255605/"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/greeninfinityresort_official/"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/green-infinity-resort-b15374352/"><i class="fab fa-linkedin"></i></a>
                         <a href="#"><i class="fab fa-youtube"></i></a>
                     </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2024 Green Infinity Resort. All rights reserved.</p>
+                <p>© 2024 GIR Destination. All rights reserved.</p>
             </div>
         </div>
     </footer>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog – GIR | Green Infinity Resort</title>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <!-- EmailJS SDK (kept for consistency) -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+<!-- ======================  NAVIGATION (same as index) ====================== -->
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">
+            <img src="img/logo.png" alt="GIR" />
+        </div>
+        <ul class="nav-menu">
+            <li class="nav-item"><a href="index.html#home" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+            <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+            <li class="nav-item"><a href="acc.html" class="nav-link">Accommodation</a></li>
+            <li class="nav-item"><a href="activity.html" class="nav-link">Activity</a></li>
+            <li class="nav-item"><a href="package.html" class="nav-link">Package</a></li>
+            <li class="nav-item"><a href="index.html#contact" class="nav-link">Contact</a></li>
+            <li class="nav-item"><a href="blogs.html" class="nav-link active">Blog</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </div>
+</nav>
+
+<!-- ======================  BLOG HERO ====================== -->
+
+<!-- ======================  BLOG LISTING ====================== -->
+<section class="section blog-section">
+    <div class="container">
+
+        <h2 class="section-title">Latest Posts</h2>
+
+        <div class="blog-grid">
+
+            <!-- Blog Card 1 -->
+            <article class="blog-card">
+                <div class="blog-img">
+                    <img src="img/blog1.jpg" alt="Zip‑line adventure">
+                </div>
+                <div class="blog-content">
+                    <span class="blog-date">Oct 28, 2025</span>
+                    <h3>Soaring Above the Canopy – Our Zip‑Line Experience</h3>
+                    <p>Feel the rush of wind as you glide 200 ft above the forest floor. Read our guide to the best zip‑line moments at GIR.</p>
+                    <a href="blog-post-1.html" class="read-more">Read More →</a>
+                </div>
+            </article>
+
+            <!-- Blog Card 2 -->
+            <article class="blog-card">
+                <div class="blog-img">
+                    <img src="img/blog2.jpg" alt="Mud house night">
+                </div>
+                <div class="blog-content">
+                    <span class="blog-date">Oct 15, 2025</span>
+                    <h3>A Night in a Rustic Mud House</h3>
+                    <p>Discover why our eco‑friendly mud houses are the perfect blend of tradition and comfort.</p>
+                    <a href="blog-post-2.html" class="read-more">Read More →</a>
+                </div>
+            </article>
+
+            <!-- Blog Card 3 -->
+            <article class="blog-card">
+                <div class="blog-img">
+                    <img src="img/blog3.jpg" alt="Team building">
+                </div>
+                <div class="blog-content">
+                    <span class="blog-date">Sep 30, 2025</span>
+                    <h3>Corporate Team‑Building That Actually Works</h3>
+                    <p>Rope courses, treasure hunts, and bonfire debriefs – see how we turn colleagues into friends.</p>
+                    <a href="blog-post-3.html" class="read-more">Read More →</a>
+                </div>
+            </article>
+
+            <!-- Add more cards as needed -->
+        </div>
+
+        <div class="cta-btn-container">
+            <a href="index.html#contact" class="cta-btn">Plan Your Visit</a>
+        </div>
+    </div>
+</section>
+
+<!-- ======================  FLOATING ACTION BUTTONS ====================== -->
+<div class="floating-buttons">
+    <a href="tel:+918123456789" class="fab-btn call-btn" aria-label="Call Us">
+        <i class="fas fa-phone"></i>
+    </a>
+    <a href="https://wa.me/918123456789?text=Hi!%20I'm%20interested%20in%20GIR%20packages."
+       class="fab-btn whatsapp-btn" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</div>
+
+<!-- ======================  FOOTER (same as index) ====================== -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>GIR</h3>
+                <p>Your ultimate adventure destination for unforgettable experiences.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="index.html#accommodation">Accommodation</a></li>
+                    <li><a href="index.html#activity">Activities</a></li>
+                    <li><a href="package.html">Packages</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <ul class="contact-info">
+                    <li>
+                        <a href="tel:+919876543210">
+                            <i class="fas fa-phone"></i> +91 98802 35556
+                        </a>
+                    </li>
+                    <li>
+                        <a href="mailto:girdestination@gmail.com">
+                            <i class="fas fa-envelope"></i> greeninfinityresort.com
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 GIR Destination. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- ======================  SCRIPTS (same as index) ====================== -->
+<script>
+    // Hamburger menu toggle
+    const hamburger = document.querySelector('.hamburger');
+    const navMenu = document.querySelector('.nav-menu');
+
+    hamburger.addEventListener('click', () => {
+        hamburger.classList.toggle('active');
+        navMenu.classList.toggle('active');
+    });
+
+    document.querySelectorAll('.nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
+        });
+    });
+</script>
+
+<script>
+    // EmailJS init (kept for any future forms on blog)
+    emailjs.init('JEkbnfOA5RJHuy1Lc');
+</script>
+
+</body>
+</html>
